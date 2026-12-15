@@ -9,19 +9,19 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/just-fiends",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "JustFiends",
       "name": "Just Fiends",
-      "description": "Six linked slopes: envelopes, LFOs and oscillators that share one Time, spread by Intone. Every mode and Run mode is labelled, and a display shows all six shapes",
+      "description": "[Modulation + Synth voice] Six linked slopes: envelopes, LFOs and oscillators that share one Time, spread by Intone. Every mode and Run mode is labelled, and a display shows all six shapes",
       "tags": [
-        "Envelope generator",
         "Function generator",
-        "LFO",
         "Oscillator",
+        "Hardware clone",
+        "Envelope generator",
+        "Low-frequency oscillator",
         "Polyphonic",
         "Slew limiter",
         "Clock modulator"
@@ -30,9 +30,10 @@
     {
       "slug": "WeirdSisters",
       "name": "Weird Sisters",
-      "description": "Three linked filters (low, centre, high) around one frequency: crossover or formant, with resonance or a dry/wet blend. A display draws all three responses",
+      "description": "[Colour FX + Synth voice] Three linked filters (low, centre, high) around one frequency: crossover or formant, with resonance or a dry/wet blend. A display draws all three responses",
       "tags": [
         "Filter",
+        "Hardware clone",
         "Polyphonic",
         "Equalizer"
       ]
@@ -40,10 +41,10 @@
     {
       "slug": "Mangrave",
       "name": "Mangrave",
-      "description": "Formant oscillator after the Mangrove technical map, with the PPM section built in: impulse, sync and cycle modes, trigger, to-air, sine, saw, PWM and hollow outputs. A scope shows the core and the impulses",
+      "description": "[Synth voice] Formant oscillator after the Mangrove technical map, with the PPM section built in: impulse, sync and cycle modes, trigger, to-air, sine, saw, PWM and hollow outputs. A scope shows the core and the impulses",
       "tags": [
         "Oscillator",
-        "VCO",
+        "Hardware clone",
         "Polyphonic"
       ]
     }
